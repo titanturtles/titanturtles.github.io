@@ -777,7 +777,8 @@ Please make sure you download the newest version since older ones are known for 
 - Difficulty: Hard
 - Google Downloads: [https://drive.google.com/file/d/1C1NOWtXT_qkRFRnK1tq9J9_iOC1WyY27/view?usp=drive_link](https://drive.google.com/file/d/1C1NOWtXT_qkRFRnK1tq9J9_iOC1WyY27/view?usp=drive_link)
 - MD5 Checksum: `c3f39c25ac05311b6f5ef236c9cd17fe`
-- Login: Administrator:Cyberpatriot21
+- Extraction password: `QTl7t8qIGR`
+- Login: `Administrator`:`Cyberpatriot21`
 
 ---
 
