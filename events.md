@@ -121,11 +121,9 @@ layout: default
 ## <code style="color : gold">History</code>
 Our Club Cheer: We are a Team, Write History, Leave a Legend, GO TITANTURTLES!
 
-We are CyberPatriot competition teams TitanTurtles, TitanTortoises, TitanWugui, TitanTortugas, TitanTartarugas, and TitanKame.
+We are CyberPatriot competition teams TitanTurtles, TitanTortoises, TitanWugui, TitanTortugas, TitanTartarugas, and TitanKame. 
 
-We have written history every year for the past 5 years. Whether it was becoming State Champion multiple times consecutively, sweeping the top 3 State award spots in Oregon, or qualifying for the National Finals, the TitanTurtles club has gained an unimaginable amount of competition and cybersecurity knowledge. We thank the parents, mentors, coaches, students, and all other teams who have supported us in our journeys. Anyone can make it, anyone can do it, anyone can become a champion—it just depends on you. 5 years ago, we placed in the top 150 in the Semifinals round. Now we are National Champions. Be that student who strives to do more, learn more, teach more, support more—and maybe one day, your team can walk on the national stage of not just CyberPatriot, but any competition.
-
-"True success requires failure. You cannot have one without the other. It is the failures that test your resolve, that build your stamina, and that prepare you for the ultimate victories." - William H. McRaven
+"You're delusional until you're successful, then you're history."
 
 CyberPatriot Awards:
 - <code style="color : gold">National Champion</code> (OPEN DIVISION) - **CyberPatriot 18 National Finals**
