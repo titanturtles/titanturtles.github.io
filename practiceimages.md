@@ -73,7 +73,7 @@ Also, there is a google sheet sharing practice images as well: [https://tinyurl.
 
 ---
 
-## Linux Images
+## Linux and UNIX Images
 
 * [SPACE FORCE SERVER: Deb 8, M](#space-force-server)
 * [NARNIA MINECRAFT SERVER: Ubu 22, M](#narnia-minecraft-server)
@@ -114,6 +114,7 @@ Also, there is a google sheet sharing practice images as well: [https://tinyurl.
 * [CYBERTECH REMASTERED: Ubu 24, M](#cybertech-remastered)
 * [AVENGERS INFINITY WAR: MINT 21, E](#avengers-infinity-war)
 * [CHOCOLATE FACTORY: MINT 21, M](#chocolate-factory-mint-21)
+* [LOLMEBSD: FreeBSD](#lolmebsd)
 
 ---
 
@@ -1537,6 +1538,20 @@ In advance of the 2026 eCitadel Open, we are pleased to offer competitors an exc
 - Note:
   - This image is designed to be at a State round level.
   - Special thanks to @lolmenow for his feedback and help!
+  
+---
+
+### LOLMEBSD
+
+<img width="400" alt="lolmebsd" src="https://github.com/user-attachments/assets/d511dd26-125b-4085-be45-a610e8782ac4" />
+
+- Name: LOLMEBSD
+- OS: FreeBSD
+- Author: snow
+- Difficulty: unknown
+- Original Download: uploading ...
+- MD5 Checksum: 
+- Credential: 
   
 ---
 
