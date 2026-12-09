@@ -114,7 +114,7 @@ Also, there is a google sheet sharing practice images as well: [https://tinyurl.
 * [CYBERTECH REMASTERED: Ubu 24, M](#cybertech-remastered)
 * [AVENGERS INFINITY WAR: MINT 21, E](#avengers-infinity-war)
 * [CHOCOLATE FACTORY: MINT 21, M](#chocolate-factory-mint-21)
-* [LOLMEBSD: FreeBSD](#lolmebsd)
+* [LOLMEBSD: FreeBSD, U](#lolmebsd)
 
 ---
 
@@ -1549,9 +1549,9 @@ In advance of the 2026 eCitadel Open, we are pleased to offer competitors an exc
 - OS: FreeBSD
 - Author: snow
 - Difficulty: unknown
-- Original Download: uploading ...
+- Original Download: [https://drive.google.com/file/d/1F4jtL5BvQDi8edFN-kt4s66sHX66h3GE/view?usp=sharing](https://drive.google.com/file/d/1F4jtL5BvQDi8edFN-kt4s66sHX66h3GE/view?usp=sharing)
 - MD5 Checksum: 
-- Credential: 
+- Credential: `lolmeow`:`password`
   
 ---
 
