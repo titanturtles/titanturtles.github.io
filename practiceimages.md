@@ -1550,7 +1550,7 @@ In advance of the 2026 eCitadel Open, we are pleased to offer competitors an exc
 - Author: snow
 - Difficulty: unknown
 - Original Download: [https://drive.google.com/file/d/1F4jtL5BvQDi8edFN-kt4s66sHX66h3GE/view?usp=sharing](https://drive.google.com/file/d/1F4jtL5BvQDi8edFN-kt4s66sHX66h3GE/view?usp=sharing)
-- MD5 Checksum: 
+- MD5 Checksum: `cfcf177e066e1bc0aad0b2221cee2f85`
 - Credential: `lolmeow`:`password`
   
 ---
