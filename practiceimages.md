@@ -71,6 +71,7 @@ Also, there is a google sheet sharing practice images as well: [https://tinyurl.
 * [L'ÉQUIPE DU DICTATEUR: Win 11, M](#léquipe-du-dictateur)
 * [CHOCOLATE FACTORY: WinServer 2022, M](#chocolate-factory-server-22)
 * [GREEK MYTHOLOGY: Win 11, U](#greek-mythology)
+* [DISTRICT 13: WinServer 2022, MH](#district-13)
 
 ---
 
@@ -871,6 +872,18 @@ Please make sure you download the newest version since older ones are known for 
 
 ---
 
+### DISTRICT 13
+
+- Name: DISTRICT 13
+- OS: WINDOWS SERVER 2022
+- Author: gooseman042
+- Difficulty: Medium-Hard
+- Google Downloads: [https://drive.google.com/file/d/1EJXcC2SP3awuIjON9y655dLO4eZPZkmW/view?usp=sharing](https://drive.google.com/file/d/1EJXcC2SP3awuIjON9y655dLO4eZPZkmW/view?usp=sharing)
+- Alternative Downloads: [https://drive.google.com/file/d/1g6lVwKxJUi4AnyqLJp0zW5XOXgd28jFd/view?usp=drive_link](https://drive.google.com/file/d/1g6lVwKxJUi4AnyqLJp0zW5XOXgd28jFd/view?usp=drive_link)
+- MD5 Checksum: `2c44e33532440746ffba86622e4ea95c`
+- Walkthrough: (Please give the image as much of a chance as you can (as in play it until you are absolutely truly out of ideas) before you look at the walkthrough) [https://docs.google.com/document/d/1PRwvl90g5WWAy7ODXa62Na7GSnWk_gACh91aF1vJ4uY/edit?usp=sharing](https://docs.google.com/document/d/1PRwvl90g5WWAy7ODXa62Na7GSnWk_gACh91aF1vJ4uY/edit?usp=sharing)
+
+---
 
 ### SPACE FORCE SERVER
 - Name: SPACE FORCE SERVER
