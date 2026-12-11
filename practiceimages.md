@@ -70,6 +70,7 @@ Also, there is a google sheet sharing practice images as well: [https://tinyurl.
 * [MIDDLESEA HOSPITAL: WinServer 2025, SH](#middlesea-hospital)
 * [L'ÉQUIPE DU DICTATEUR: Win 11, M](#léquipe-du-dictateur)
 * [CHOCOLATE FACTORY: WinServer 2022, M](#chocolate-factory-server-22)
+* [GREEK MYTHOLOGY: Win 11, U](#greek-mythology)
 
 ---
 
@@ -854,6 +855,19 @@ Please make sure you download the newest version since older ones are known for 
 - Note:
   - This image is designed to be at a State round level.
   - Special thanks to @lolmenow for his feedback and help!
+
+---
+
+
+### GREEK MYTHOLOGY
+
+- Name: GREEK MYTHOLOGY
+- OS: WINDOWS 11
+- Author: james_the_legend
+- Difficulty: Unknown
+- Google Downloads: [https://drive.google.com/file/d/1EgM0Hhurz9qvxtqkR_Wcev2WSxVYULUV/view?usp=drive_link](https://drive.google.com/file/d/1EgM0Hhurz9qvxtqkR_Wcev2WSxVYULUV/view?usp=drive_link)
+- MD5 Checksum: `6722fcfcfc599f282e05f3c9444b27c6`
+- Default Credentials: `Cyb3rPatriot123!`
 
 ---
 
