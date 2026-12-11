@@ -886,19 +886,15 @@ Please make sure you download the newest version since older ones are known for 
 
 ---
 
-### DISTRICT 13
+### GENERIC WINDOWS 2022 PRACTICE
 
-- Name: DISTRICT 13
+- Name: GENERIC WINDOWS 2022 PRACTICE
 - OS: WINDOWS SERVER 2022
 - Author: unknown
 - Difficulty: unknown
-- Google Downloads: [https://drive.google.com/file/d/1N87xlGHyOJjFCIElEP6Bh089k7nuzrJW/view](https://drive.google.com/file/d/1N87xlGHyOJjFCIElEP6Bh089k7nuzrJW/view)
-- Additional Downloads: [https://drive.google.com/file/d/1mdN_vrBiCGXnC8UniJwYckPkWtnMuWKE/view?usp=drive_link](https://drive.google.com/file/d/1mdN_vrBiCGXnC8UniJwYckPkWtnMuWKE/view?usp=drive_link)
-- MD5 Checksum: `15b7e4ce4054d63a4df4d32b7263d16f`
-- Default Credentials: `charliebucket` / `G0ld3n_t1ck3t!!`
-- Note:
-  - This image is designed to be at a State round level.
-  - Special thanks to @lolmenow for his feedback and help!
+- Google Downloads: [https://drive.google.com/file/d/1JUQLly7S0m980L1kEm7tH2bKvjwklVcb/view](https://drive.google.com/file/d/1JUQLly7S0m980L1kEm7tH2bKvjwklVcb/view)
+- Additional Downloads: 
+- MD5 Checksum: `f56efa871dcfd58273bad22c28b157a8`
 
 ---
 
