@@ -893,7 +893,7 @@ Please make sure you download the newest version since older ones are known for 
 - Author: unknown
 - Difficulty: unknown
 - Google Downloads: [https://drive.google.com/file/d/1JUQLly7S0m980L1kEm7tH2bKvjwklVcb/view](https://drive.google.com/file/d/1JUQLly7S0m980L1kEm7tH2bKvjwklVcb/view)
-- Additional Downloads: 
+- Alternative Downloads: [https://drive.google.com/file/d/1Qdy7DVjn74ZWYcWpVauqgySOigfx01S5/view?usp=drive_link](https://drive.google.com/file/d/1Qdy7DVjn74ZWYcWpVauqgySOigfx01S5/view?usp=drive_link)
 - MD5 Checksum: `f56efa871dcfd58273bad22c28b157a8`
 
 ---
