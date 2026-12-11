@@ -72,6 +72,7 @@ Also, there is a google sheet sharing practice images as well: [https://tinyurl.
 * [CHOCOLATE FACTORY: WinServer 2022, M](#chocolate-factory-server-22)
 * [GREEK MYTHOLOGY: Win 11, U](#greek-mythology)
 * [DISTRICT 13: WinServer 2022, MH](#district-13)
+* [GENERIC WINDOWS 2022 PRACTICE: WinServer 2022, U](#generic-windows-2022-practice)
 
 ---
 
@@ -885,6 +886,22 @@ Please make sure you download the newest version since older ones are known for 
 
 ---
 
+### DISTRICT 13
+
+- Name: DISTRICT 13
+- OS: WINDOWS SERVER 2022
+- Author: unknown
+- Difficulty: unknown
+- Google Downloads: [https://drive.google.com/file/d/1N87xlGHyOJjFCIElEP6Bh089k7nuzrJW/view](https://drive.google.com/file/d/1N87xlGHyOJjFCIElEP6Bh089k7nuzrJW/view)
+- Additional Downloads: [https://drive.google.com/file/d/1mdN_vrBiCGXnC8UniJwYckPkWtnMuWKE/view?usp=drive_link](https://drive.google.com/file/d/1mdN_vrBiCGXnC8UniJwYckPkWtnMuWKE/view?usp=drive_link)
+- MD5 Checksum: `15b7e4ce4054d63a4df4d32b7263d16f`
+- Default Credentials: `charliebucket` / `G0ld3n_t1ck3t!!`
+- Note:
+  - This image is designed to be at a State round level.
+  - Special thanks to @lolmenow for his feedback and help!
+
+---
+
 ### SPACE FORCE SERVER
 - Name: SPACE FORCE SERVER
 - OS: DEBIAN 8
@@ -893,13 +910,7 @@ Please make sure you download the newest version since older ones are known for 
   - Matthew	Design, Theme, Deployment, Tutorial
   - shiversoftdev	Engine Lead, Deployment, Theme
 - Difficulty: Intermediate
-- Google Downloads: (Preferred) [https://drive.google.com/file/d/1Eo6FIq9UfWtzyIso62FH9yJ922Kvj54T/view](https://drive.google.com/file/d/1Eo6FIq9UfWtzyIso62FH9yJ922Kvj54T/view)
-- Additional Downloads: [https://drive.google.com/file/d/1yVqvSJRoo-k7FYBn5wzwjBFUJ1wpXKVr/view?usp=drive_link](https://drive.google.com/file/d/1yVqvSJRoo-k7FYBn5wzwjBFUJ1wpXKVr/view?usp=drive_link)
-- MD5 Checksum: `adf0092872d27cef4f15eb7d7ef23916`
-- Additional Info:
-  - Original Website: https://magistrate.shiversoft.net/
-  - Answer Key: https://drive.google.com/file/d/1tcSyEDYHZp_Qi9FkVif5KJWUR8KafykJ/view
-
+- Google Downloads: (Preferred) [https://drive.google.com/file/d/1JUQLly7S0m980L1kEm7tH2bKvjwklVcb/view](https://drive.google.com/file/d/1JUQLly7S0m980L1kEm7tH2bKvjwklVcb/view)
 
 ---
 
