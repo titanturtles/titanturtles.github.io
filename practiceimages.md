@@ -117,7 +117,8 @@ Also, there is a google sheet sharing practice images as well: [https://tinyurl.
 * [CYBERTECH REMASTERED: Ubu 24, M](#cybertech-remastered)
 * [AVENGERS INFINITY WAR: MINT 21, E](#avengers-infinity-war)
 * [CHOCOLATE FACTORY: MINT 21, M](#chocolate-factory-mint-21)
-* [LOLMEBSD: FreeBSD, U](#lolmebsd)
+* [LOLMEBSD: FreeBSD 15.1, SH](#lolmebsd)
+* [ANIMAL FARM: FreeBSD 14, H](#animal-farm)
 
 ---
 
@@ -1581,7 +1582,7 @@ In advance of the 2026 eCitadel Open, we are pleased to offer competitors an exc
 <img width="400" alt="lolmebsd" src="https://github.com/user-attachments/assets/d511dd26-125b-4085-be45-a610e8782ac4" />
 
 - Name: LOLMEBSD
-- OS: FreeBSD
+- OS: FreeBSD 15.1
 - Author: snow
 - Difficulty: Super Hard
 - Original Download: [https://drive.google.com/file/d/1Cp8bHQpU6GFBZkubXgVoJosuhs8Ephys/view?usp=drive_link](https://drive.google.com/file/d/1Cp8bHQpU6GFBZkubXgVoJosuhs8Ephys/view?usp=drive_link)
@@ -1591,6 +1592,18 @@ In advance of the 2026 eCitadel Open, we are pleased to offer competitors an exc
   
 ---
 
+### ANIMAL FARM
+
+- Name: ANIMAL FARM
+- OS: FreeBSD 14 (32bit)
+- Author: gooseman042
+- Difficulty: Hard
+- Original Download: [https://drive.google.com/file/d/1cKnzrrS4OGksQ6eYNi_UsCgBy36DjQZ0/view?usp=sharing](https://drive.google.com/file/d/1cKnzrrS4OGksQ6eYNi_UsCgBy36DjQZ0/view?usp=sharing)
+- Additional Download: [https://drive.google.com/file/d/1eRYZ7yLjAA9_O6iDIja2JruISmJsObrV/view?usp=drive_link](https://drive.google.com/file/d/1eRYZ7yLjAA9_O6iDIja2JruISmJsObrV/view?usp=drive_link)
+- MD5 Checksum: `642dc1522886065323bd9516a71c64cb`
+- Credential: `root`:`V7#qM92!xR4@pL83zK6$`
+  
+---
 ### FINAL R3 BDSM
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/1f52cbda-fac1-4e1f-b7b5-87cc838c7aad" />
