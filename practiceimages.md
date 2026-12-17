@@ -1583,9 +1583,10 @@ In advance of the 2026 eCitadel Open, we are pleased to offer competitors an exc
 - Name: LOLMEBSD
 - OS: FreeBSD
 - Author: snow
-- Difficulty: unknown
-- Original Download: [https://drive.google.com/file/d/1F4jtL5BvQDi8edFN-kt4s66sHX66h3GE/view?usp=sharing](https://drive.google.com/file/d/1F4jtL5BvQDi8edFN-kt4s66sHX66h3GE/view?usp=sharing)
-- MD5 Checksum: `cfcf177e066e1bc0aad0b2221cee2f85`
+- Difficulty: Super Hard
+- Original Download: [https://drive.google.com/file/d/1Cp8bHQpU6GFBZkubXgVoJosuhs8Ephys/view?usp=drive_link](https://drive.google.com/file/d/1Cp8bHQpU6GFBZkubXgVoJosuhs8Ephys/view?usp=drive_link)
+- Additional Download: [https://drive.google.com/file/d/101AZOsBlAWWt1XXq4O_lMGIZVMUi6Onp/view?usp=drive_link](https://drive.google.com/file/d/101AZOsBlAWWt1XXq4O_lMGIZVMUi6Onp/view?usp=drive_link)
+- MD5 Checksum: `72162c4cef74daf7d24d504ee0b980e1`
 - Credential: `lolmeow`:`password`
   
 ---
