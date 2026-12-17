@@ -1588,6 +1588,8 @@ In advance of the 2026 eCitadel Open, we are pleased to offer competitors an exc
 - Original Download: [https://drive.google.com/file/d/1Cp8bHQpU6GFBZkubXgVoJosuhs8Ephys/view?usp=drive_link](https://drive.google.com/file/d/1Cp8bHQpU6GFBZkubXgVoJosuhs8Ephys/view?usp=drive_link)
 - Additional Download: [https://drive.google.com/file/d/101AZOsBlAWWt1XXq4O_lMGIZVMUi6Onp/view?usp=drive_link](https://drive.google.com/file/d/101AZOsBlAWWt1XXq4O_lMGIZVMUi6Onp/view?usp=drive_link)
 - MD5 Checksum: `72162c4cef74daf7d24d504ee0b980e1`
+- The missing goose: [https://drive.google.com/file/d/1PnS2GSjljXJs2l6InsALuEwuFz_DL5v5/view?usp=sharing](https://drive.google.com/file/d/1PnS2GSjljXJs2l6InsALuEwuFz_DL5v5/view?usp=sharing)
+- Additional missing goose: [https://drive.google.com/file/d/1g0AMjk2e-H5X95Tk3tOvySagv9FhBgrD/view?usp=drive_link](https://drive.google.com/file/d/1g0AMjk2e-H5X95Tk3tOvySagv9FhBgrD/view?usp=drive_link)
 - Credential: `lolmeow`:`password`
   
 ---
